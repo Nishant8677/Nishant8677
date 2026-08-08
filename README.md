@@ -33,7 +33,7 @@ harmful** below a buffer-pool threshold, and profiling the dashboard's actual
 queries cut page load **217 s → 30 s** by fixing predicate pushdown, not indexes.
 Negative result published with the method.
 
-### ⚡ [Fake News Detection API](https://github.com/Nishant8677/fake-news-detection-api)
+### ⚡ [Fake News Detection API](https://github.com/Nishant8677/fake-news-detection-api) · [▶ live demo](https://fake-news-detection-api-ktb2chsjvps7cqgsmknbcn.streamlit.app/)
 FastAPI service around a fine-tuned BERT 6-class claim classifier (LIAR), Dockerized.
 
 `FastAPI` `BERT` `Docker` `Hugging Face`
